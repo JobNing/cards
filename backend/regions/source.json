@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/modood/Administrative-divisions-of-China",
+  "commit": "c49d495b40ac73eb1a66f6eeae5f8fd10696f035",
+  "dataYear": 2023,
+  "counts": {
+    "provinces": 31,
+    "cities": 342,
+    "areas": 2978,
+    "streets": 41352,
+    "villages": 620573
+  },
+  "total": 665276
+}

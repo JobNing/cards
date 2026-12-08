@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寄语 · 管理后台</title>
+<link rel="stylesheet" href="/src/admin.css?v=6">
+</head>
+<body>
+<section id="loginView" class="login-view" aria-label="管理员登录" hidden>
+  <div class="login-brand"><span class="mark">寄</span><h1>寄语管理后台</h1></div>
+  <form id="login" class="surface login-card">
+    <h2>管理员登录</h2>
+    <label>账号<input name="username" autocomplete="username" required></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    <p id="loginStatus" role="status"></p>
+    <button class="primary">登录</button>
+    <a href="/">返回寄语</a>
+  </form>
+</section>
+<div id="workspace" class="workspace" hidden>
+  <aside>
+    <div class="brand"><span class="mark">寄</span><div><strong>寄语</strong><small>管理后台</small></div></div>
+    <nav id="tabs" aria-label="管理菜单">
+      <button data-page="taskRewards"><span aria-hidden="true">☆</span> 任务奖励</button>
+      <button data-page="homepage"><span aria-hidden="true">◫</span> 主页数据</button>
+      <button data-page="rules"><span aria-hidden="true">✧</span> 抽卡概率</button>
+      <button data-page="cards"><span aria-hidden="true">▤</span> 卡片管理</button>
+      <button data-page="categories"><span aria-hidden="true">▦</span> 分类管理</button>
+      <button data-page="users"><span aria-hidden="true">◎</span> 用户管理</button>
+      <button data-page="review"><span aria-hidden="true">✓</span> 审核申请</button>
+    </nav>
+  </aside>
+  <main>
+    <header><h1 id="pageTitle"></h1><a class="button" href="/">返回寄语 <span aria-hidden="true">↗</span></a></header>
+    <p id="status" role="status" hidden></p>
+    <section id="panel"></section>
+  </main>
+</div>
+<p id="loading" role="status">正在加载管理后台…</p>
+<dialog id="editor" aria-labelledby="editorTitle">
+  <form method="dialog" class="dialog-head"><h2 id="editorTitle"></h2><button aria-label="关闭">×</button></form>
+  <form id="editForm"></form>
+</dialog>
+<dialog id="reviewImageDialog" aria-labelledby="reviewImageTitle">
+  <form method="dialog" class="dialog-head"><h2 id="reviewImageTitle">申请配图</h2><button aria-label="关闭">×</button></form>
+  <img id="reviewFullImage" alt="申请配图">
+</dialog>
+<script type="module" src="/src/admin.js?v=10"></script>
+</body>
+</html>

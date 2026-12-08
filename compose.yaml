@@ -1,0 +1,18 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: wordprism_root_local
+      MYSQL_DATABASE: wordprism
+      MYSQL_USER: wordprism
+      MYSQL_PASSWORD: wordprism_local
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - wordprism_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
+      interval: 5s
+      retries: 30
+volumes:
+  wordprism_mysql:

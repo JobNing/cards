@@ -1,0 +1,1446 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "小学英语",
+      "code": "PRIMARY",
+      "description": "从生活里的第一个词开始 · 基础词汇示例"
+    },
+    {
+      "id": 2,
+      "name": "大学四级",
+      "code": "CET-4",
+      "description": "向更广阔的世界进阶 · 四级词汇示例"
+    },
+    {
+      "id": 3,
+      "name": "初中英语",
+      "code": "JUNIOR",
+      "description": "初中英语模拟词库"
+    },
+    {
+      "id": 4,
+      "name": "大学六级",
+      "code": "CET-6",
+      "description": "大学六级模拟词库"
+    },
+    {
+      "id": 5,
+      "name": "雅思英语",
+      "code": "IELTS",
+      "description": "雅思英语模拟词库"
+    },
+    {
+      "id": 6,
+      "name": "托福英语",
+      "code": "TOEFL",
+      "description": "冲刺留学与深造 · 托福词汇示例"
+    },
+    {
+      "id": 7,
+      "name": "考研英语",
+      "code": "KAOYAN",
+      "description": "读懂长难句的第一步 · 考研词汇示例"
+    },
+    {
+      "id": 8,
+      "name": "高中英语",
+      "code": "SENIOR",
+      "description": "课堂与阅读里的高频词 · 高中词汇示例"
+    },
+    {
+      "id": 9,
+      "name": "商务英语",
+      "code": "BUSINESS",
+      "description": "会议、邮件与谈判 · 商务词汇示例"
+    },
+    {
+      "id": 10,
+      "name": "旅行英语",
+      "code": "TRAVEL",
+      "description": "上路就能用的句子 · 旅行词汇示例"
+    },
+    {
+      "id": 11,
+      "name": "日常口语",
+      "code": "SPOKEN",
+      "description": "把词说进生活里 · 口语词汇示例"
+    },
+    {
+      "id": 12,
+      "name": "儿童英语",
+      "code": "KIDS",
+      "description": "从身边的事物认词 · 儿童词汇示例"
+    },
+    {
+      "id": 13,
+      "name": "新闻英语",
+      "code": "NEWS",
+      "description": "看懂标题与报道 · 新闻词汇示例"
+    },
+    {
+      "id": 14,
+      "name": "科技英语",
+      "code": "TECH",
+      "description": "屏幕背后的词汇 · 科技词汇示例"
+    },
+    {
+      "id": 15,
+      "name": "医学英语",
+      "code": "MEDIC",
+      "description": "认识身体与健康 · 医学词汇示例"
+    },
+    {
+      "id": 16,
+      "name": "法律英语",
+      "code": "LAW",
+      "description": "合同与规则里的词 · 法律词汇示例"
+    },
+    {
+      "id": 17,
+      "name": "艺术英语",
+      "code": "ART",
+      "description": "颜色、作品与舞台 · 艺术词汇示例"
+    },
+    {
+      "id": 18,
+      "name": "体育英语",
+      "code": "SPORT",
+      "description": "赛场上的动作与精神 · 体育词汇示例"
+    },
+    {
+      "id": 19,
+      "name": "美食英语",
+      "code": "FOOD",
+      "description": "从菜单点到厨房 · 美食词汇示例"
+    },
+    {
+      "id": 20,
+      "name": "自然英语",
+      "code": "NATURE",
+      "description": "山海、天气与生物 · 自然词汇示例"
+    }
+  ],
+  "words": [
+    {
+      "id": 101,
+      "bookId": 1,
+      "word": "apple",
+      "phonetic": "/ˈæpəl/",
+      "meaning": "n. 苹果",
+      "example": "An apple a day keeps the doctor away.",
+      "translation": "一天一苹果，医生远离我。",
+      "rarity": "N"
+    },
+    {
+      "id": 102,
+      "bookId": 1,
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "meaning": "n. 书",
+      "example": "This book is my favorite.",
+      "translation": "这是我最喜欢的书。",
+      "rarity": "N"
+    },
+    {
+      "id": 103,
+      "bookId": 1,
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "meaning": "n. 太阳",
+      "example": "The sun is shining today.",
+      "translation": "今天阳光灿烂。",
+      "rarity": "N"
+    },
+    {
+      "id": 104,
+      "bookId": 1,
+      "word": "friend",
+      "phonetic": "/frend/",
+      "meaning": "n. 朋友",
+      "example": "She is my best friend.",
+      "translation": "她是我最好的朋友。",
+      "rarity": "N"
+    },
+    {
+      "id": 105,
+      "bookId": 1,
+      "word": "water",
+      "phonetic": "/ˈwɔːtər/",
+      "meaning": "n. 水",
+      "example": "Please drink some water.",
+      "translation": "请喝一些水。",
+      "rarity": "R"
+    },
+    {
+      "id": 106,
+      "bookId": 1,
+      "word": "happy",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "adj. 快乐的",
+      "example": "I am happy to see you.",
+      "translation": "见到你我很高兴。",
+      "rarity": "R"
+    },
+    {
+      "id": 107,
+      "bookId": 1,
+      "word": "family",
+      "phonetic": "/ˈfæməli/",
+      "meaning": "n. 家庭",
+      "example": "I love my family.",
+      "translation": "我爱我的家人。",
+      "rarity": "R"
+    },
+    {
+      "id": 108,
+      "bookId": 1,
+      "word": "garden",
+      "phonetic": "/ˈɡɑːrdən/",
+      "meaning": "n. 花园",
+      "example": "Flowers grow in the garden.",
+      "translation": "花朵在花园里生长。",
+      "rarity": "SR"
+    },
+    {
+      "id": 109,
+      "bookId": 1,
+      "word": "learn",
+      "phonetic": "/lɜːrn/",
+      "meaning": "v. 学习",
+      "example": "We learn something new every day.",
+      "translation": "我们每天都学到新东西。",
+      "rarity": "SR"
+    },
+    {
+      "id": 110,
+      "bookId": 1,
+      "word": "wonder",
+      "phonetic": "/ˈwʌndər/",
+      "meaning": "n. 惊奇；奇迹",
+      "example": "The world is full of wonder.",
+      "translation": "世界充满奇迹。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 111,
+      "bookId": 1,
+      "word": "dream",
+      "phonetic": "/driːm/",
+      "meaning": "n. 梦想；v. 做梦",
+      "example": "Never give up your dream.",
+      "translation": "永远不要放弃你的梦想。",
+      "rarity": "UR"
+    },
+    {
+      "id": 112,
+      "bookId": 1,
+      "word": "beautiful",
+      "phonetic": "/ˈbjuːtɪfəl/",
+      "meaning": "adj. 美丽的",
+      "example": "What a beautiful day!",
+      "translation": "多么美好的一天！",
+      "rarity": "LR"
+    },
+    {
+      "id": 201,
+      "bookId": 2,
+      "word": "achieve",
+      "phonetic": "/əˈtʃiːv/",
+      "meaning": "v. 实现；达到",
+      "example": "You can achieve your goals with practice.",
+      "translation": "通过练习，你可以实现目标。",
+      "rarity": "N"
+    },
+    {
+      "id": 202,
+      "bookId": 2,
+      "word": "benefit",
+      "phonetic": "/ˈbenɪfɪt/",
+      "meaning": "n. 益处；v. 使受益",
+      "example": "Reading has many benefits.",
+      "translation": "阅读有很多益处。",
+      "rarity": "N"
+    },
+    {
+      "id": 203,
+      "bookId": 2,
+      "word": "challenge",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "meaning": "n. 挑战",
+      "example": "Learning a language is a challenge.",
+      "translation": "学习语言是一项挑战。",
+      "rarity": "N"
+    },
+    {
+      "id": 204,
+      "bookId": 2,
+      "word": "develop",
+      "phonetic": "/dɪˈveləp/",
+      "meaning": "v. 发展；培养",
+      "example": "We need to develop good habits.",
+      "translation": "我们需要培养好习惯。",
+      "rarity": "N"
+    },
+    {
+      "id": 205,
+      "bookId": 2,
+      "word": "efficient",
+      "phonetic": "/ɪˈfɪʃənt/",
+      "meaning": "adj. 高效的",
+      "example": "This is an efficient way to learn.",
+      "translation": "这是一种高效的学习方法。",
+      "rarity": "R"
+    },
+    {
+      "id": 206,
+      "bookId": 2,
+      "word": "focus",
+      "phonetic": "/ˈfoʊkəs/",
+      "meaning": "v. 集中；n. 焦点",
+      "example": "Focus on one task at a time.",
+      "translation": "每次专注于一项任务。",
+      "rarity": "R"
+    },
+    {
+      "id": 207,
+      "bookId": 2,
+      "word": "inspire",
+      "phonetic": "/ɪnˈspaɪər/",
+      "meaning": "v. 激励；启发",
+      "example": "Her story inspires me.",
+      "translation": "她的故事激励着我。",
+      "rarity": "R"
+    },
+    {
+      "id": 208,
+      "bookId": 2,
+      "word": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "meaning": "n. 旅程",
+      "example": "Learning is a lifelong journey.",
+      "translation": "学习是一段终身旅程。",
+      "rarity": "SR"
+    },
+    {
+      "id": 209,
+      "bookId": 2,
+      "word": "knowledge",
+      "phonetic": "/ˈnɑːlɪdʒ/",
+      "meaning": "n. 知识",
+      "example": "Knowledge opens new doors.",
+      "translation": "知识打开新的大门。",
+      "rarity": "SR"
+    },
+    {
+      "id": 210,
+      "bookId": 2,
+      "word": "opportunity",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "meaning": "n. 机会",
+      "example": "Every day brings a new opportunity.",
+      "translation": "每一天都带来新的机会。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 211,
+      "bookId": 2,
+      "word": "resilient",
+      "phonetic": "/rɪˈzɪliənt/",
+      "meaning": "adj. 有韧性的",
+      "example": "Be resilient when facing difficulties.",
+      "translation": "面对困难时要有韧性。",
+      "rarity": "UR"
+    },
+    {
+      "id": 212,
+      "bookId": 2,
+      "word": "perspective",
+      "phonetic": "/pərˈspektɪv/",
+      "meaning": "n. 视角；观点",
+      "example": "Travel gives us a new perspective.",
+      "translation": "旅行带给我们新的视角。",
+      "rarity": "LR"
+    },
+    {
+      "id": 301,
+      "bookId": 3,
+      "word": "borrow",
+      "phonetic": "/ˈbɑːroʊ/",
+      "meaning": "v. 借入",
+      "example": "Can I borrow your pen?",
+      "translation": "我可以借你的笔吗？",
+      "rarity": "N"
+    },
+    {
+      "id": 302,
+      "bookId": 3,
+      "word": "bridge",
+      "phonetic": "/brɪdʒ/",
+      "meaning": "n. 桥",
+      "example": "We crossed the bridge.",
+      "translation": "我们过了桥。",
+      "rarity": "R"
+    },
+    {
+      "id": 303,
+      "bookId": 3,
+      "word": "quiet",
+      "phonetic": "/ˈkwaɪət/",
+      "meaning": "adj. 安静的",
+      "example": "The street is quiet.",
+      "translation": "街上很安静。",
+      "rarity": "SR"
+    },
+    {
+      "id": 304,
+      "bookId": 3,
+      "word": "patient",
+      "phonetic": "/ˈpeɪʃənt/",
+      "meaning": "adj. 耐心的",
+      "example": "Please be patient.",
+      "translation": "请耐心一点。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 305,
+      "bookId": 3,
+      "word": "journey",
+      "phonetic": "/ˈdʒɝːni/",
+      "meaning": "n. 旅行",
+      "example": "Our journey starts here.",
+      "translation": "我们的旅程从这里开始。",
+      "rarity": "UR"
+    },
+    {
+      "id": 306,
+      "bookId": 3,
+      "word": "discover",
+      "phonetic": "/dɪˈskʌvər/",
+      "meaning": "v. 发现",
+      "example": "We discover new things daily.",
+      "translation": "我们每天都有新发现。",
+      "rarity": "LR"
+    },
+    {
+      "id": 401,
+      "bookId": 4,
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "meaning": "v. 评估",
+      "example": "We assess the risks first.",
+      "translation": "我们先评估风险。",
+      "rarity": "N"
+    },
+    {
+      "id": 402,
+      "bookId": 4,
+      "word": "coherent",
+      "phonetic": "/koʊˈhɪrənt/",
+      "meaning": "adj. 连贯的",
+      "example": "Her argument is coherent.",
+      "translation": "她的论证很连贯。",
+      "rarity": "R"
+    },
+    {
+      "id": 403,
+      "bookId": 4,
+      "word": "implicit",
+      "phonetic": "/ɪmˈplɪsɪt/",
+      "meaning": "adj. 含蓄的",
+      "example": "The message was implicit.",
+      "translation": "这层意思没有明说。",
+      "rarity": "SR"
+    },
+    {
+      "id": 404,
+      "bookId": 4,
+      "word": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "meaning": "v. 分配",
+      "example": "We allocate funds to research.",
+      "translation": "我们拨款支持研究。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 405,
+      "bookId": 4,
+      "word": "subtle",
+      "phonetic": "/ˈsʌtəl/",
+      "meaning": "adj. 微妙的",
+      "example": "Notice the subtle difference.",
+      "translation": "留意这个微妙的差别。",
+      "rarity": "UR"
+    },
+    {
+      "id": 406,
+      "bookId": 4,
+      "word": "integrity",
+      "phonetic": "/ɪnˈteɡrəti/",
+      "meaning": "n. 正直",
+      "example": "She acted with integrity.",
+      "translation": "她行事正直。",
+      "rarity": "LR"
+    },
+    {
+      "id": 501,
+      "bookId": 5,
+      "word": "habitat",
+      "phonetic": "/ˈhæbɪtæt/",
+      "meaning": "n. 栖息地",
+      "example": "Wetlands provide habitat for birds.",
+      "translation": "湿地为鸟类提供栖息地。",
+      "rarity": "N"
+    },
+    {
+      "id": 502,
+      "bookId": 5,
+      "word": "urban",
+      "phonetic": "/ˈɝːbən/",
+      "meaning": "adj. 城市的",
+      "example": "Urban areas need green spaces.",
+      "translation": "城市地区需要绿地。",
+      "rarity": "R"
+    },
+    {
+      "id": 503,
+      "bookId": 5,
+      "word": "emission",
+      "phonetic": "/ɪˈmɪʃən/",
+      "meaning": "n. 排放",
+      "example": "The emission of methane is rising.",
+      "translation": "甲烷排放量正在上升。",
+      "rarity": "SR"
+    },
+    {
+      "id": 504,
+      "bookId": 5,
+      "word": "conserve",
+      "phonetic": "/kənˈsɝːv/",
+      "meaning": "v. 节约",
+      "example": "We need to conserve water.",
+      "translation": "我们需要节约用水。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 505,
+      "bookId": 5,
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "meaning": "v. 适应",
+      "example": "Species adapt to change.",
+      "translation": "物种会适应变化。",
+      "rarity": "UR"
+    },
+    {
+      "id": 506,
+      "bookId": 5,
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbəl/",
+      "meaning": "adj. 可持续的",
+      "example": "The city needs sustainable transport.",
+      "translation": "这座城市需要可持续的交通。",
+      "rarity": "LR"
+    },
+    {
+      "id": 601,
+      "bookId": 6,
+      "word": "campus",
+      "phonetic": "/ˈkæmpəs/",
+      "meaning": "n. 校园",
+      "example": "The campus is quiet at dawn.",
+      "translation": "黎明时校园很安静。",
+      "rarity": "N"
+    },
+    {
+      "id": 602,
+      "bookId": 6,
+      "word": "lecture",
+      "phonetic": "/ˈlektʃər/",
+      "meaning": "n. 讲座",
+      "example": "The lecture starts at nine.",
+      "translation": "讲座九点开始。",
+      "rarity": "R"
+    },
+    {
+      "id": 603,
+      "bookId": 6,
+      "word": "scholarship",
+      "phonetic": "/ˈskɑːlərʃɪp/",
+      "meaning": "n. 奖学金",
+      "example": "She won a scholarship.",
+      "translation": "她获得了奖学金。",
+      "rarity": "SR"
+    },
+    {
+      "id": 604,
+      "bookId": 6,
+      "word": "fluent",
+      "phonetic": "/ˈfluːənt/",
+      "meaning": "adj. 流利的",
+      "example": "He is fluent in English.",
+      "translation": "他英语很流利。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 605,
+      "bookId": 6,
+      "word": "thesis",
+      "phonetic": "/ˈθiːsɪs/",
+      "meaning": "n. 论文",
+      "example": "The thesis is almost done.",
+      "translation": "论文快写完了。",
+      "rarity": "UR"
+    },
+    {
+      "id": 606,
+      "bookId": 6,
+      "word": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "meaning": "adj. 学术的",
+      "example": "This is an academic journal.",
+      "translation": "这是一本学术期刊。",
+      "rarity": "LR"
+    },
+    {
+      "id": 607,
+      "bookId": 7,
+      "word": "analyze",
+      "phonetic": "/ˈænəlaɪz/",
+      "meaning": "v. 分析",
+      "example": "Analyze the passage first.",
+      "translation": "先分析这篇文章。",
+      "rarity": "N"
+    },
+    {
+      "id": 608,
+      "bookId": 7,
+      "word": "context",
+      "phonetic": "/ˈkɑːntekst/",
+      "meaning": "n. 上下文",
+      "example": "Guess the word from context.",
+      "translation": "根据上下文猜词。",
+      "rarity": "R"
+    },
+    {
+      "id": 609,
+      "bookId": 7,
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "meaning": "n. 摘要",
+      "example": "Read the abstract carefully.",
+      "translation": "仔细阅读摘要。",
+      "rarity": "SR"
+    },
+    {
+      "id": 610,
+      "bookId": 7,
+      "word": "interpret",
+      "phonetic": "/ɪnˈtɝːprət/",
+      "meaning": "v. 解释",
+      "example": "How do you interpret this line?",
+      "translation": "你如何解释这一句？",
+      "rarity": "SSR"
+    },
+    {
+      "id": 611,
+      "bookId": 7,
+      "word": "coherent",
+      "phonetic": "/koʊˈhɪrənt/",
+      "meaning": "adj. 连贯的",
+      "example": "Keep the essay coherent.",
+      "translation": "让文章保持连贯。",
+      "rarity": "UR"
+    },
+    {
+      "id": 612,
+      "bookId": 7,
+      "word": "profound",
+      "phonetic": "/prəˈfaʊnd/",
+      "meaning": "adj. 深刻的",
+      "example": "The idea is profound.",
+      "translation": "这个想法很深刻。",
+      "rarity": "LR"
+    },
+    {
+      "id": 613,
+      "bookId": 8,
+      "word": "chapter",
+      "phonetic": "/ˈtʃæptər/",
+      "meaning": "n. 章节",
+      "example": "Finish this chapter tonight.",
+      "translation": "今晚读完这一章。",
+      "rarity": "N"
+    },
+    {
+      "id": 614,
+      "bookId": 8,
+      "word": "grammar",
+      "phonetic": "/ˈɡræmər/",
+      "meaning": "n. 语法",
+      "example": "Grammar makes meaning clear.",
+      "translation": "语法让意思更清楚。",
+      "rarity": "R"
+    },
+    {
+      "id": 615,
+      "bookId": 8,
+      "word": "vocabulary",
+      "phonetic": "/voʊˈkæbjəleri/",
+      "meaning": "n. 词汇",
+      "example": "Build your vocabulary daily.",
+      "translation": "每天积累词汇。",
+      "rarity": "SR"
+    },
+    {
+      "id": 616,
+      "bookId": 8,
+      "word": "essay",
+      "phonetic": "/ˈeseɪ/",
+      "meaning": "n. 散文；短文",
+      "example": "She wrote a short essay.",
+      "translation": "她写了一篇短文。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 617,
+      "bookId": 8,
+      "word": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "meaning": "v. 复习",
+      "example": "Revise the notes before class.",
+      "translation": "上课前复习笔记。",
+      "rarity": "UR"
+    },
+    {
+      "id": 618,
+      "bookId": 8,
+      "word": "brilliant",
+      "phonetic": "/ˈbrɪljənt/",
+      "meaning": "adj. 杰出的",
+      "example": "That was a brilliant answer.",
+      "translation": "那是个出色的回答。",
+      "rarity": "LR"
+    },
+    {
+      "id": 619,
+      "bookId": 9,
+      "word": "meeting",
+      "phonetic": "/ˈmiːtɪŋ/",
+      "meaning": "n. 会议",
+      "example": "The meeting begins now.",
+      "translation": "会议现在开始。",
+      "rarity": "N"
+    },
+    {
+      "id": 620,
+      "bookId": 9,
+      "word": "invoice",
+      "phonetic": "/ˈɪnvɔɪs/",
+      "meaning": "n. 发票",
+      "example": "Please send the invoice.",
+      "translation": "请把发票发过来。",
+      "rarity": "R"
+    },
+    {
+      "id": 621,
+      "bookId": 9,
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡoʊʃieɪt/",
+      "meaning": "v. 谈判",
+      "example": "We negotiate the price.",
+      "translation": "我们在谈价格。",
+      "rarity": "SR"
+    },
+    {
+      "id": 622,
+      "bookId": 9,
+      "word": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "meaning": "n. 截止日期",
+      "example": "The deadline is Friday.",
+      "translation": "截止日期是周五。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 623,
+      "bookId": 9,
+      "word": "proposal",
+      "phonetic": "/prəˈpoʊzəl/",
+      "meaning": "n. 提案",
+      "example": "The proposal was accepted.",
+      "translation": "提案被采纳了。",
+      "rarity": "UR"
+    },
+    {
+      "id": 624,
+      "bookId": 9,
+      "word": "strategic",
+      "phonetic": "/strəˈtiːdʒɪk/",
+      "meaning": "adj. 战略的",
+      "example": "This is a strategic choice.",
+      "translation": "这是一个战略选择。",
+      "rarity": "LR"
+    },
+    {
+      "id": 625,
+      "bookId": 10,
+      "word": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "meaning": "n. 票",
+      "example": "I booked a train ticket.",
+      "translation": "我订了一张火车票。",
+      "rarity": "N"
+    },
+    {
+      "id": 626,
+      "bookId": 10,
+      "word": "luggage",
+      "phonetic": "/ˈlʌɡɪdʒ/",
+      "meaning": "n. 行李",
+      "example": "Where is my luggage?",
+      "translation": "我的行李在哪里？",
+      "rarity": "R"
+    },
+    {
+      "id": 627,
+      "bookId": 10,
+      "word": "reservation",
+      "phonetic": "/ˌrezərˈveɪʃən/",
+      "meaning": "n. 预订",
+      "example": "The reservation is confirmed.",
+      "translation": "预订已确认。",
+      "rarity": "SR"
+    },
+    {
+      "id": 628,
+      "bookId": 10,
+      "word": "departure",
+      "phonetic": "/dɪˈpɑːrtʃər/",
+      "meaning": "n. 出发",
+      "example": "Departure is at noon.",
+      "translation": "中午出发。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 629,
+      "bookId": 10,
+      "word": "souvenir",
+      "phonetic": "/ˌsuːvəˈnɪr/",
+      "meaning": "n. 纪念品",
+      "example": "This souvenir is handmade.",
+      "translation": "这份纪念品是手工的。",
+      "rarity": "UR"
+    },
+    {
+      "id": 630,
+      "bookId": 10,
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnəreri/",
+      "meaning": "n. 行程",
+      "example": "Check the itinerary again.",
+      "translation": "再核对一下行程。",
+      "rarity": "LR"
+    },
+    {
+      "id": 631,
+      "bookId": 11,
+      "word": "hello",
+      "phonetic": "/həˈloʊ/",
+      "meaning": "int. 你好",
+      "example": "Hello, nice to meet you.",
+      "translation": "你好，很高兴认识你。",
+      "rarity": "N"
+    },
+    {
+      "id": 632,
+      "bookId": 11,
+      "word": "please",
+      "phonetic": "/pliːz/",
+      "meaning": "adv. 请",
+      "example": "Please say that again.",
+      "translation": "请再说一遍。",
+      "rarity": "R"
+    },
+    {
+      "id": 633,
+      "bookId": 11,
+      "word": "thanks",
+      "phonetic": "/θæŋks/",
+      "meaning": "n. 感谢",
+      "example": "Thanks for your help.",
+      "translation": "谢谢你的帮助。",
+      "rarity": "SR"
+    },
+    {
+      "id": 634,
+      "bookId": 11,
+      "word": "sorry",
+      "phonetic": "/ˈsɑːri/",
+      "meaning": "adj. 抱歉的",
+      "example": "Sorry, I am late.",
+      "translation": "抱歉，我迟到了。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 635,
+      "bookId": 11,
+      "word": "maybe",
+      "phonetic": "/ˈmeɪbi/",
+      "meaning": "adv. 也许",
+      "example": "Maybe we can talk later.",
+      "translation": "也许我们稍后再聊。",
+      "rarity": "UR"
+    },
+    {
+      "id": 636,
+      "bookId": 11,
+      "word": "wonderful",
+      "phonetic": "/ˈwʌndərfəl/",
+      "meaning": "adj. 极好的",
+      "example": "That sounds wonderful.",
+      "translation": "听起来棒极了。",
+      "rarity": "LR"
+    },
+    {
+      "id": 637,
+      "bookId": 12,
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "meaning": "n. 猫",
+      "example": "The cat is sleeping.",
+      "translation": "猫在睡觉。",
+      "rarity": "N"
+    },
+    {
+      "id": 638,
+      "bookId": 12,
+      "word": "ball",
+      "phonetic": "/bɔːl/",
+      "meaning": "n. 球",
+      "example": "Throw the ball to me.",
+      "translation": "把球扔给我。",
+      "rarity": "R"
+    },
+    {
+      "id": 639,
+      "bookId": 12,
+      "word": "color",
+      "phonetic": "/ˈkʌlər/",
+      "meaning": "n. 颜色",
+      "example": "What color is the sky?",
+      "translation": "天空是什么颜色？",
+      "rarity": "SR"
+    },
+    {
+      "id": 640,
+      "bookId": 12,
+      "word": "happy",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "adj. 快乐的",
+      "example": "The children look happy.",
+      "translation": "孩子们看起来很开心。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 641,
+      "bookId": 12,
+      "word": "draw",
+      "phonetic": "/drɔː/",
+      "meaning": "v. 画",
+      "example": "Draw a big sun.",
+      "translation": "画一个大太阳。",
+      "rarity": "UR"
+    },
+    {
+      "id": 642,
+      "bookId": 12,
+      "word": "rainbow",
+      "phonetic": "/ˈreɪnboʊ/",
+      "meaning": "n. 彩虹",
+      "example": "A rainbow follows the rain.",
+      "translation": "雨后出现了彩虹。",
+      "rarity": "LR"
+    },
+    {
+      "id": 643,
+      "bookId": 13,
+      "word": "headline",
+      "phonetic": "/ˈhedlaɪn/",
+      "meaning": "n. 标题",
+      "example": "The headline is bold.",
+      "translation": "标题用了粗体。",
+      "rarity": "N"
+    },
+    {
+      "id": 644,
+      "bookId": 13,
+      "word": "report",
+      "phonetic": "/rɪˈpɔːrt/",
+      "meaning": "n. 报道",
+      "example": "The report came out today.",
+      "translation": "这篇报道今天发表了。",
+      "rarity": "R"
+    },
+    {
+      "id": 645,
+      "bookId": 13,
+      "word": "witness",
+      "phonetic": "/ˈwɪtnəs/",
+      "meaning": "n. 目击者",
+      "example": "A witness described the scene.",
+      "translation": "一位目击者描述了现场。",
+      "rarity": "SR"
+    },
+    {
+      "id": 646,
+      "bookId": 13,
+      "word": "election",
+      "phonetic": "/ɪˈlekʃən/",
+      "meaning": "n. 选举",
+      "example": "The election is next month.",
+      "translation": "选举在下个月。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 647,
+      "bookId": 13,
+      "word": "crisis",
+      "phonetic": "/ˈkraɪsɪs/",
+      "meaning": "n. 危机",
+      "example": "The city faces a water crisis.",
+      "translation": "这座城市面临用水危机。",
+      "rarity": "UR"
+    },
+    {
+      "id": 648,
+      "bookId": 13,
+      "word": "breakthrough",
+      "phonetic": "/ˈbreɪkθruː/",
+      "meaning": "n. 突破",
+      "example": "Scientists announced a breakthrough.",
+      "translation": "科学家宣布了一项突破。",
+      "rarity": "LR"
+    },
+    {
+      "id": 649,
+      "bookId": 14,
+      "word": "screen",
+      "phonetic": "/skriːn/",
+      "meaning": "n. 屏幕",
+      "example": "The screen is too bright.",
+      "translation": "屏幕太亮了。",
+      "rarity": "N"
+    },
+    {
+      "id": 650,
+      "bookId": 14,
+      "word": "data",
+      "phonetic": "/ˈdeɪtə/",
+      "meaning": "n. 数据",
+      "example": "The data looks incomplete.",
+      "translation": "这些数据看起来不完整。",
+      "rarity": "R"
+    },
+    {
+      "id": 651,
+      "bookId": 14,
+      "word": "update",
+      "phonetic": "/ʌpˈdeɪt/",
+      "meaning": "v. 更新",
+      "example": "Update the app tonight.",
+      "translation": "今晚更新这个应用。",
+      "rarity": "SR"
+    },
+    {
+      "id": 652,
+      "bookId": 14,
+      "word": "network",
+      "phonetic": "/ˈnetwɝːk/",
+      "meaning": "n. 网络",
+      "example": "The network is slow.",
+      "translation": "网络很慢。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 653,
+      "bookId": 14,
+      "word": "algorithm",
+      "phonetic": "/ˈælɡərɪðəm/",
+      "meaning": "n. 算法",
+      "example": "This algorithm sorts names.",
+      "translation": "这个算法用来给名字排序。",
+      "rarity": "UR"
+    },
+    {
+      "id": 654,
+      "bookId": 14,
+      "word": "interface",
+      "phonetic": "/ˈɪntərfeɪs/",
+      "meaning": "n. 界面",
+      "example": "The interface is simple.",
+      "translation": "界面很简洁。",
+      "rarity": "LR"
+    },
+    {
+      "id": 655,
+      "bookId": 15,
+      "word": "pulse",
+      "phonetic": "/pʌls/",
+      "meaning": "n. 脉搏",
+      "example": "The nurse checked his pulse.",
+      "translation": "护士测了他的脉搏。",
+      "rarity": "N"
+    },
+    {
+      "id": 656,
+      "bookId": 15,
+      "word": "clinic",
+      "phonetic": "/ˈklɪnɪk/",
+      "meaning": "n. 诊所",
+      "example": "The clinic opens early.",
+      "translation": "诊所开门很早。",
+      "rarity": "R"
+    },
+    {
+      "id": 657,
+      "bookId": 15,
+      "word": "symptom",
+      "phonetic": "/ˈsɪmptəm/",
+      "meaning": "n. 症状",
+      "example": "Fever is a common symptom.",
+      "translation": "发烧是常见症状。",
+      "rarity": "SR"
+    },
+    {
+      "id": 658,
+      "bookId": 15,
+      "word": "recover",
+      "phonetic": "/rɪˈkʌvər/",
+      "meaning": "v. 康复",
+      "example": "She will recover soon.",
+      "translation": "她很快就会康复。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 659,
+      "bookId": 15,
+      "word": "vaccine",
+      "phonetic": "/vækˈsiːn/",
+      "meaning": "n. 疫苗",
+      "example": "The vaccine is available.",
+      "translation": "疫苗已经可以接种。",
+      "rarity": "UR"
+    },
+    {
+      "id": 660,
+      "bookId": 15,
+      "word": "diagnosis",
+      "phonetic": "/ˌdaɪəɡˈnoʊsɪs/",
+      "meaning": "n. 诊断",
+      "example": "The diagnosis was clear.",
+      "translation": "诊断结果很明确。",
+      "rarity": "LR"
+    },
+    {
+      "id": 661,
+      "bookId": 16,
+      "word": "contract",
+      "phonetic": "/ˈkɑːntrækt/",
+      "meaning": "n. 合同",
+      "example": "Read the contract twice.",
+      "translation": "把合同读两遍。",
+      "rarity": "N"
+    },
+    {
+      "id": 662,
+      "bookId": 16,
+      "word": "court",
+      "phonetic": "/kɔːrt/",
+      "meaning": "n. 法庭",
+      "example": "The court is in session.",
+      "translation": "法庭正在开庭。",
+      "rarity": "R"
+    },
+    {
+      "id": 663,
+      "bookId": 16,
+      "word": "clause",
+      "phonetic": "/klɔːz/",
+      "meaning": "n. 条款",
+      "example": "This clause protects both sides.",
+      "translation": "这条条款保护双方。",
+      "rarity": "SR"
+    },
+    {
+      "id": 664,
+      "bookId": 16,
+      "word": "rights",
+      "phonetic": "/raɪts/",
+      "meaning": "n. 权利",
+      "example": "Know your rights.",
+      "translation": "了解你的权利。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 665,
+      "bookId": 16,
+      "word": "evidence",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "n. 证据",
+      "example": "The evidence is solid.",
+      "translation": "证据很扎实。",
+      "rarity": "UR"
+    },
+    {
+      "id": 666,
+      "bookId": 16,
+      "word": "verdict",
+      "phonetic": "/ˈvɝːdɪkt/",
+      "meaning": "n. 裁决",
+      "example": "The verdict came at dusk.",
+      "translation": "裁决在黄昏时宣布。",
+      "rarity": "LR"
+    },
+    {
+      "id": 667,
+      "bookId": 17,
+      "word": "canvas",
+      "phonetic": "/ˈkænvəs/",
+      "meaning": "n. 画布",
+      "example": "The canvas is still blank.",
+      "translation": "画布还是空白的。",
+      "rarity": "N"
+    },
+    {
+      "id": 668,
+      "bookId": 17,
+      "word": "gallery",
+      "phonetic": "/ˈɡæləri/",
+      "meaning": "n. 画廊",
+      "example": "We visited a small gallery.",
+      "translation": "我们参观了一家小画廊。",
+      "rarity": "R"
+    },
+    {
+      "id": 669,
+      "bookId": 17,
+      "word": "melody",
+      "phonetic": "/ˈmelədi/",
+      "meaning": "n. 旋律",
+      "example": "The melody is gentle.",
+      "translation": "旋律很柔和。",
+      "rarity": "SR"
+    },
+    {
+      "id": 670,
+      "bookId": 17,
+      "word": "sculpture",
+      "phonetic": "/ˈskʌlptʃər/",
+      "meaning": "n. 雕塑",
+      "example": "The sculpture stands in the hall.",
+      "translation": "雕塑立在大厅里。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 671,
+      "bookId": 17,
+      "word": "palette",
+      "phonetic": "/ˈpælət/",
+      "meaning": "n. 调色板",
+      "example": "Mix blue on the palette.",
+      "translation": "在调色板上调蓝色。",
+      "rarity": "UR"
+    },
+    {
+      "id": 672,
+      "bookId": 17,
+      "word": "masterpiece",
+      "phonetic": "/ˈmæstərpiːs/",
+      "meaning": "n. 杰作",
+      "example": "This painting is a masterpiece.",
+      "translation": "这幅画是一件杰作。",
+      "rarity": "LR"
+    },
+    {
+      "id": 673,
+      "bookId": 18,
+      "word": "team",
+      "phonetic": "/tiːm/",
+      "meaning": "n. 队伍",
+      "example": "Our team won the match.",
+      "translation": "我们队赢了比赛。",
+      "rarity": "N"
+    },
+    {
+      "id": 674,
+      "bookId": 18,
+      "word": "coach",
+      "phonetic": "/koʊtʃ/",
+      "meaning": "n. 教练",
+      "example": "The coach called a timeout.",
+      "translation": "教练叫了暂停。",
+      "rarity": "R"
+    },
+    {
+      "id": 675,
+      "bookId": 18,
+      "word": "stadium",
+      "phonetic": "/ˈsteɪdiəm/",
+      "meaning": "n. 体育场",
+      "example": "The stadium was full.",
+      "translation": "体育场座无虚席。",
+      "rarity": "SR"
+    },
+    {
+      "id": 676,
+      "bookId": 18,
+      "word": "sprint",
+      "phonetic": "/sprɪnt/",
+      "meaning": "v. 冲刺",
+      "example": "She sprinted to the finish.",
+      "translation": "她冲向终点。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 677,
+      "bookId": 18,
+      "word": "victory",
+      "phonetic": "/ˈvɪktəri/",
+      "meaning": "n. 胜利",
+      "example": "Victory felt sweet.",
+      "translation": "胜利的感觉很甜。",
+      "rarity": "UR"
+    },
+    {
+      "id": 678,
+      "bookId": 18,
+      "word": "champion",
+      "phonetic": "/ˈtʃæmpiən/",
+      "meaning": "n. 冠军",
+      "example": "The champion waved to the crowd.",
+      "translation": "冠军向观众挥手。",
+      "rarity": "LR"
+    },
+    {
+      "id": 679,
+      "bookId": 19,
+      "word": "menu",
+      "phonetic": "/ˈmenjuː/",
+      "meaning": "n. 菜单",
+      "example": "The menu is on the table.",
+      "translation": "菜单在桌上。",
+      "rarity": "N"
+    },
+    {
+      "id": 680,
+      "bookId": 19,
+      "word": "recipe",
+      "phonetic": "/ˈresəpi/",
+      "meaning": "n. 食谱",
+      "example": "This recipe needs lemon.",
+      "translation": "这个食谱需要柠檬。",
+      "rarity": "R"
+    },
+    {
+      "id": 681,
+      "bookId": 19,
+      "word": "flavor",
+      "phonetic": "/ˈfleɪvər/",
+      "meaning": "n. 风味",
+      "example": "The flavor is smoky.",
+      "translation": "味道带一点烟熏。",
+      "rarity": "SR"
+    },
+    {
+      "id": 682,
+      "bookId": 19,
+      "word": "dessert",
+      "phonetic": "/dɪˈzɝːt/",
+      "meaning": "n. 甜点",
+      "example": "Dessert comes last.",
+      "translation": "甜点最后上。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 683,
+      "bookId": 19,
+      "word": "appetizer",
+      "phonetic": "/ˈæpɪtaɪzər/",
+      "meaning": "n. 开胃菜",
+      "example": "We shared an appetizer.",
+      "translation": "我们分了一份开胃菜。",
+      "rarity": "UR"
+    },
+    {
+      "id": 684,
+      "bookId": 19,
+      "word": "delicious",
+      "phonetic": "/dɪˈlɪʃəs/",
+      "meaning": "adj. 美味的",
+      "example": "The soup is delicious.",
+      "translation": "这汤很好喝。",
+      "rarity": "LR"
+    },
+    {
+      "id": 685,
+      "bookId": 20,
+      "word": "forest",
+      "phonetic": "/ˈfɔːrɪst/",
+      "meaning": "n. 森林",
+      "example": "The forest smells like rain.",
+      "translation": "森林里有雨的气味。",
+      "rarity": "N"
+    },
+    {
+      "id": 686,
+      "bookId": 20,
+      "word": "river",
+      "phonetic": "/ˈrɪvər/",
+      "meaning": "n. 河流",
+      "example": "The river runs to the sea.",
+      "translation": "河流奔向大海。",
+      "rarity": "R"
+    },
+    {
+      "id": 687,
+      "bookId": 20,
+      "word": "breeze",
+      "phonetic": "/briːz/",
+      "meaning": "n. 微风",
+      "example": "A breeze moved the leaves.",
+      "translation": "微风吹动了树叶。",
+      "rarity": "SR"
+    },
+    {
+      "id": 688,
+      "bookId": 20,
+      "word": "wildlife",
+      "phonetic": "/ˈwaɪldlaɪf/",
+      "meaning": "n. 野生动植物",
+      "example": "Wildlife needs quiet nights.",
+      "translation": "野生动植物需要安静的夜晚。",
+      "rarity": "SSR"
+    },
+    {
+      "id": 689,
+      "bookId": 20,
+      "word": "blossom",
+      "phonetic": "/ˈblɑːsəm/",
+      "meaning": "n. 花朵",
+      "example": "The blossom opened at noon.",
+      "translation": "花朵在中午绽开。",
+      "rarity": "UR"
+    },
+    {
+      "id": 690,
+      "bookId": 20,
+      "word": "wilderness",
+      "phonetic": "/ˈwɪldərnəs/",
+      "meaning": "n. 荒野",
+      "example": "They hiked into the wilderness.",
+      "translation": "他们徒步走进荒野。",
+      "rarity": "LR"
+    }
+  ]
+}

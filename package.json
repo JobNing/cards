@@ -1,0 +1,37 @@
+{
+  "name": "word-prism",
+  "version": "3.0.0",
+  "description": "英语单词全息抽卡与账号收藏 · Go + MySQL",
+  "type": "module",
+  "scripts": {
+    "start": "bash scripts/start.sh",
+    "generate-assets": "node scripts/generate-assets.mjs",
+    "build:avatar": "node scripts/build-avatar.mjs",
+    "check:api": "python3 scripts/check-api.py"
+  },
+  "keywords": [
+    "interactive-design",
+    "css-3d",
+    "holographic-card",
+    "web-audio-api",
+    "tactile-ui",
+    "zero-dependency",
+    "sdf-raymarching"
+  ],
+  "author": "WORD PRISM",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lone3m-tech/prism-holo-pack.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "dependencies": {
+    "@dicebear/core": "^9.4.2",
+    "@dicebear/lorelei": "^9.4.2"
+  }
+}

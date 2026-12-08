@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN" data-studio-light="day" data-app-loading>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="寄语 社交卡：撕开卡包，收集大家写下的卡片。">
+  <meta property="og:title" content="寄语 · 社交卡">
+  <meta property="og:description" content="寄语 社交卡：撕开卡包，收集大家写下的卡片。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230d1511'/><path d='M16 4 19.2 12.8 28 16 19.2 19.2 16 28 12.8 19.2 4 16 12.8 12.8Z' fill='%2332ad62'/></svg>">
+  <script>try{document.documentElement.dataset.studioLight=localStorage.getItem('smkt-pack-lighting-v2')==='dark'?'dark':'day'}catch{}</script>
+  <style>
+    html[data-app-loading] body{overflow:hidden}
+    html[data-app-loading] body > :not(#assetLoader){visibility:hidden!important;pointer-events:none!important}
+    #assetLoader{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fafaf8;color:#202322;font-family:system-ui,sans-serif}
+    .asset-loader-panel{width:min(300px,calc(100vw - 64px));text-align:center}
+    .asset-loader-mark{font-size:38px;font-weight:600;letter-spacing:8px;margin:0 0 36px}
+    #assetMessage{font-size:13px;color:#686d68;min-height:20px;margin-bottom:16px}
+    #assetProgress{display:block;width:100%;height:4px;border:0;border-radius:4px;overflow:hidden;appearance:none;background:#e4e6e1;accent-color:#303b32}
+    #assetProgress::-webkit-progress-bar{background:#e4e6e1}
+    #assetProgress::-webkit-progress-value{background:#303b32;transition:width .15s}
+    #assetProgress::-moz-progress-bar{background:#303b32}
+    #assetPercent{display:block;font:12px system-ui;margin-top:12px;font-variant-numeric:tabular-nums;color:#686d68}
+    .asset-loader-note{font-size:12px;line-height:1.9;color:#858a84;margin:0 0 24px}
+    #assetRetry{border:1px solid #cdd1cb;background:transparent;color:inherit;border-radius:20px;padding:9px 22px;margin-top:24px;cursor:pointer}
+  </style>
+  <title>寄语 · 社交卡</title>
+  <link rel="stylesheet" href="src/styles.css?v=9">
+  <link rel="stylesheet" href="src/words.css?v=12">
+  <link rel="stylesheet" href="src/auth.css?v=1">
+  <link rel="stylesheet" href="src/me-page.css?v=7">
+  <link rel="stylesheet" href="src/card-effects.css?v=23">
+  <link rel="stylesheet" href="src/sheets.css?v=9">
+  <link rel="stylesheet" href="src/reference-cards.css?v=10">
+</head>
+<body aria-busy="true">
+  <section id="assetLoader" aria-label="正在加载素材">
+    <div class="asset-loader-panel">
+      <p class="asset-loader-mark">寄语</p>
+      <p id="assetMessage" role="status">正在准备卡片世界</p>
+      <p class="asset-loader-note">首次加载素材会稍慢，请耐心等待。<br>素材会缓存在浏览器中，下次进入更快。</p>
+      <progress id="assetProgress" max="100" value="0" aria-label="素材加载进度"></progress>
+      <output id="assetPercent">0%</output>
+      <button id="assetRetry" type="button" hidden>重新加载</button>
+      <noscript><p>请启用 JavaScript 后重新打开页面。</p></noscript>
+    </div>
+  </section>
+  <h1 class="sr-only">寄语 社交卡</h1>
+
+  <!-- 顶部标题与灯光、音效 -->
+  <header class="top-bar">
+    <div class="brand-row">
+      <a class="home-back" href="index.html" aria-label="返回创业首页">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 11.2 12 4l8 7.2"/>
+          <path d="M6.5 10.2V20h11V10.2"/>
+          <path d="M10 20v-5h4v5"/>
+        </svg>
+      </a>
+      <a class="word-brand" href="/" aria-label="寄语 首页"><span class="brand-symbol">✧</span><span>寄语</span></a>
+    </div>
+    <div class="utility-cluster">
+      <button class="util-btn mode-btn" id="themeModeBtn" type="button" aria-label="切换舞台灯光模式">
+        <svg class="icon-mode" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g class="icon-darkroom">
+            <path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5a8.8 8.8 0 1 0 10.7 10.7Z"/>
+          </g>
+          <g class="icon-daylight">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </g>
+        </svg>
+      </button>
+
+      <button class="util-btn mute-btn" id="muteBtn" type="button" aria-label="静音切换" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+          <path d="M4 9.5v5h3.5l4.5 4v-13l-4.5 4z" fill="currentColor"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <g class="icon-sound-on">
+              <path d="M15.5 9.2a4 4 0 0 1 0 5.6"/>
+              <path d="M18.2 6.8a7.5 7.5 0 0 1 0 10.4"/>
+            </g>
+            <g class="icon-sound-off">
+              <path d="m15.5 9.5 5 5m0-5-5 5"/>
+            </g>
+          </g>
+        </svg>
+      </button>
+      <button class="util-btn avatar-btn" id="accountBtn" type="button" aria-label="登录 / 注册"><img id="accountAvatar" alt="" width="28" height="28"></button>
+    </div>
+  </header>
+
+  <aside class="word-library pack-picker" aria-label="选择卡包"><p id="bookDescription" hidden></p></aside>
+  <!-- 高罕出货横幅 -->
+  <div class="pull-banner" id="pullBanner" aria-live="polite" hidden>
+    <span class="banner-kicker" id="bannerKicker">PRISM ARCHIVE</span>
+    <strong class="banner-title" id="bannerTitle">欧皇全闪包降临</strong>
+  </div>
+
+  <!-- 词汇展台 -->
+  <aside id="rareShareHint" class="rare-share-hint" aria-live="polite" hidden>
+    <div><strong id="rareShareTitle"></strong><p>截图发抖音或小红书，炫耀一下你的手气吧！</p></div>
+    <button id="dismissRareShare" type="button" aria-label="关闭晒卡提示">×</button>
+  </aside>
+  <main class="stage" id="stage">
+    <div class="stage-backdrop" aria-hidden="true">
+      <div class="stage-wash stage-backdrop-dark"></div>
+      <div class="stage-wash stage-backdrop-light"></div>
+      <i class="stage-prism"></i>
+      <i class="stage-vignette"></i>
+    </div>
+    <i class="stage-spotlight" aria-hidden="true"></i>
+    <i class="stage-grain" aria-hidden="true"></i>
+    <i class="pack-aura" id="packAura" aria-hidden="true"></i>
+    <i class="ground-shadow" id="groundShadow" aria-hidden="true"></i>
+
+    <fieldset id="packShelf" aria-label="分类卡包"></fieldset>
+    <div class="scene" id="scene">
+      <!-- 袋口内侧彩虹光流层 -->
+      <div class="jet-anchor" id="jetAnchor" aria-hidden="true">
+        <svg class="light-jet" id="lightJet" viewBox="0 0 100 76"></svg>
+      </div>
+
+      <!-- 立体镀铝复合膜补充包 -->
+      <div class="pack" id="pack">
+        <div class="pouch-face front" aria-hidden="true">
+          <span class="tear-label" id="tearLabel">◀ TEAR SEAL ⟶</span>
+          <i class="tear-guide"></i>
+          <span class="lip-shadow"><i class="foil-lip" id="bodyLip"></i></span>
+
+          <div class="pouch-foil-frame">
+            <div class="pouch-header">
+              <b class="brand-mark" id="brandLogo">社交</b>
+              <span class="edition-tag" id="editionTag">COBALT · CBL-01</span>
+            </div>
+            <i class="pouch-halo-ring"></i>
+          </div>
+
+          <div class="mascot-slot" id="mascotSlot"></div>
+
+          <div class="pouch-footer">
+            <div class="pouch-foot-row">
+              <span class="pack-foot left" id="footLeft">SERIES 01 // ARCHIVE</span>
+              <span class="pack-foot right" id="footRight">5 FOIL CARDS</span>
+            </div>
+            <span class="pack-micro-spec" id="microSpec">METALLIZED EDITION · HOLO GUARANTEED</span>
+          </div>
+        </div>
+
+        <div class="pouch-face back" aria-hidden="true">
+          <i class="back-fin"></i>
+          <div class="back-print-box">
+            <b class="brand-mark back-mark" id="backLogo">寄语</b>
+            <p class="back-blurb" id="backBlurb">12 Archival Sprites<br>Holo Foil or Higher Guaranteed</p>
+            <span class="back-spec" id="backSpec">AUTHENTIC MYLAR FOIL PACK · LOT 2026-S01</span>
+          </div>
+          <i class="back-barcode"></i>
+        </div>
+
+        <!-- 12 段可弯曲撕条容器 -->
+        <div class="tear-flap" id="tearFlap" aria-hidden="true"></div>
+
+        <!-- 扩大热区的交互抓取按钮 -->
+        <button
+          class="grab-zone"
+          id="grabZone"
+          type="button"
+          aria-label="社交卡包（含 5 张卡）。按住顶部封口横向拖动撕开包装，或直接点击拆包。"
+        ></button>
+      </div>
+    </div>
+
+    <!-- 纸屑、撕口火花与翻牌冲击波画布 -->
+    <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+  </main>
+
+  <!-- 底部手势轻提示与一体化精密控制台 -->
+  <div class="bottom-chrome">
+    <p class="gesture-hint" id="gestureHint">按住封口横向拖动撕开 · 可先摇包透视稀有度</p>
+
+    <footer class="console-dock" id="controlConsole" aria-label="开包操作">
+      <div class="console-actions" id="actionDock">
+        <button class="dock-btn primary" id="flipAllBtn" type="button" hidden>一键翻开</button>
+        <button class="dock-btn primary" id="againBtn" type="button" hidden>再来一包</button>
+      </div>
+    </footer>
+  </div>
+  <div class="console-legacy" hidden>
+    <button id="binderBtn" type="button" aria-controls="binderModal"><span id="binderCount">0 / 0</span></button>
+    <div id="pityBadge"><i class="pity-pip"></i><i class="pity-pip"></i><i class="pity-pip"></i><span id="pityText"></span></div>
+    <button id="luckBtn" type="button"><span id="luckLabel"></span></button>
+    <button id="shakeBtn" type="button">出卡概率</button>
+    <button id="createCardBtn" type="button">创建卡片</button>
+    <button id="adminBtn" type="button" hidden>管理后台</button>
+  </div>
+
+  <!-- 12 卡黑金丝绒典藏册弹窗 -->
+  <div class="binder-modal" id="binderModal" role="dialog" aria-modal="true" aria-labelledby="binderTitle" hidden>
+    <div class="binder-backdrop" id="binderBackdrop"></div>
+    <section class="binder-sheet">
+      <header class="binder-head">
+        <div>
+          <p class="binder-sub" id="binderStatsText">已拆 0 包 · 累计收录 0 张</p>
+          <h2 class="binder-title" id="binderTitle">我的卡片</h2>
+        </div>
+        <div class="binder-actions">
+          <button class="binder-reset" id="resetBinderBtn" type="button" hidden>重置存档</button>
+          <button class="binder-close" id="closeBinderBtn" type="button" aria-label="关闭典藏卡册">关闭</button>
+        </div>
+      </header>
+      <div class="binder-sources" role="group" aria-label="卡片筛选">
+        <button type="button" data-binder-source="owned" aria-pressed="true">我的</button>
+        <button type="button" data-binder-source="created" aria-pressed="false">我创建的</button>
+        <button type="button" data-binder-source="firsts" aria-pressed="false">首位获得</button>
+        <details class="binder-category" id="binderCategoryMenu">
+          <summary><span>卡包分类</span><strong id="binderCategoryLabel">社交</strong></summary>
+          <div class="binder-category-options" id="binderCategory" role="group" aria-label="选择卡包分类"></div>
+        </details>
+        <div class="binder-collection-tools" id="binderCollectionTools">
+          <div class="binder-collection-counts" id="binderCollectionCounts" aria-live="polite"></div>
+          <label class="binder-uncollected-switch">
+            <input type="checkbox" id="binderShowUncollected" role="switch" checked>
+            <span>显示未收集</span>
+          </label>
+        </div>
+      </div>
+      <div class="binder-tools">
+        <label class="binder-search">
+          <span class="sr-only">搜索卡片</span>
+          <input id="binderSearch" type="search" placeholder="搜索卡片、含义或作者" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="binder-tiers" role="group" aria-label="按等级筛选">
+          <button type="button" data-binder-tier="" aria-pressed="true">全部</button>
+          <button type="button" class="tier-N" data-binder-tier="N" aria-pressed="false">普通</button>
+          <button type="button" class="tier-R" data-binder-tier="R" aria-pressed="false">稀有</button>
+          <button type="button" class="tier-SR" data-binder-tier="SR" aria-pressed="false">超稀有</button>
+          <button type="button" class="tier-SSR" data-binder-tier="SSR" aria-pressed="false">史诗</button>
+          <button type="button" class="tier-UR" data-binder-tier="UR" aria-pressed="false">传说</button>
+          <button type="button" class="tier-LR" data-binder-tier="LR" aria-pressed="false">神话</button>
+        </div>
+      </div>
+      <div class="binder-grid" id="binderGrid"></div>
+    </section>
+  </div>
+
+  <dialog id="authDialog" class="auth-gate" aria-labelledby="authTitle"><button class="dialog-close" id="closeAuth" type="button" aria-label="关闭登录窗口">×</button><span class="dialog-kicker">乔布宁</span><h2 id="authTitle">登录</h2><p id="authLead">使用账号和密码登录。</p><form id="authLoginForm"><label>账号<input name="account" autocomplete="username" required maxlength="32" placeholder="手机号或用户名"></label><label>密码<input name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="72" placeholder="至少 8 个字符"></label><p class="auth-error" id="authLoginError" role="alert"></p><button class="primary" type="submit">登录</button><div class="auth-links"><button type="button" id="forgotPassword">忘记密码</button><button type="button" id="openRegister">注册</button></div></form><form id="authResetForm" hidden><label>手机号<input name="phone" inputmode="numeric" autocomplete="tel" maxlength="11" required placeholder="11 位手机号"></label><label>验证码<span class="auth-code"><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="4" required placeholder="4 位验证码"><button type="button" data-send="reset">获取验证码</button></span></label><label>新密码<input name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="至少 8 个字符"></label><label>确认密码<input name="confirm" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="再输入一次"></label><p class="auth-error" id="authResetError" role="alert"></p><button class="primary" type="submit">重置密码</button><button class="auth-back" type="button" data-auth="login">返回登录</button></form><form id="authRegisterForm" hidden><label>手机号<input name="phone" inputmode="numeric" autocomplete="tel" maxlength="11" required placeholder="11 位手机号"></label><label>验证码<span class="auth-code"><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="4" required placeholder="4 位验证码"><button type="button" data-send="register">获取验证码</button></span></label><p class="auth-error" id="authRegisterError" role="alert"></p><button class="primary" type="submit">验证并继续</button><button class="auth-back" type="button" data-auth="login">返回登录</button></form><form id="authSetPasswordForm" hidden><label>密码<input name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="至少 8 个字符"></label><label>确认密码<input name="confirm" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="再输入一次"></label><p class="auth-error" id="authSetPasswordError" role="alert"></p><button class="primary" type="submit">设置密码</button></form><form id="authSignupAvatarForm" hidden><div class="auth-avatar"><img id="signupAvatar" alt="生成的头像" width="120" height="120"></div><div class="auth-avatar-actions"><button type="button" id="regenAvatar">换一张</button><label class="auth-upload">上传图片<input id="signupAvatarFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label></div><p class="auth-error" id="authSignupAvatarError" role="alert"></p><button class="primary" type="submit">完成并登录</button></form></dialog>
+  <dialog id="profileDialog" class="me-page" aria-labelledby="profileName">
+    <section class="me-view" data-me-view="home">
+      <header class="me-bar">
+        <span class="me-bar-title">我的</span>
+        <button type="button" id="profileClose" class="me-icon-btn" aria-label="关闭我的">
+          <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="me-scroll">
+        <section class="me-hero">
+          <i class="me-aurora" aria-hidden="true"></i>
+          <button type="button" class="me-avatar" data-me-go="avatar" aria-label="更换头像">
+            <img id="profileAvatar" alt="" width="88" height="88">
+            <i class="me-avatar-cam" aria-hidden="true"><svg viewBox="0 0 20 20" width="12" height="12"><path d="M3 7.2c0-1 .8-1.7 1.7-1.7h1.8l1.2-1.8h4.6l1.2 1.8h1.8c1 0 1.7.8 1.7 1.7v7.1c0 1-.8 1.7-1.7 1.7H4.7c-1 0-1.7-.8-1.7-1.7z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i>
+          </button>
+          <h2 id="profileName">收藏家</h2>
+          <p class="me-handle" id="profileHandle"></p>
+          <p id="profileBio">还没有简介</p>
+          <button type="button" class="me-chip-btn" data-me-go="info">编辑资料</button>
+        </section>
+
+        <section class="me-stats" aria-label="我的数据">
+          <div><strong id="meStatCollected">0</strong><span>收藏卡片</span></div>
+          <div><strong id="meStatPacks">0</strong><span>拆过卡包</span></div>
+          <div><strong id="meStatCreated">0</strong><span>上架创作</span></div>
+          <div><strong id="meStatFirsts">0</strong><span>首位发现</span></div>
+          <div><strong id="meStatRemaining">—</strong><span>剩余开卡次数</span></div>
+        </section>
+
+        <section class="me-actions" aria-label="常用功能">
+          <button type="button" class="me-action is-primary" data-me-action="create">
+            <i aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><rect x="4" y="2.8" width="12" height="14.4" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7v6M7 10h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></i>
+            <span><strong>创建卡片</strong><small>写一张卡，也能申请新分类</small></span>
+          </button>
+          <button type="button" class="me-action" data-me-action="binder">
+            <i aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><rect x="3" y="2.5" width="14" height="15" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 2.5v15M10.2 7.2h3.8M10.2 10.4h2.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></i>
+            <span><strong>卡片收藏</strong><small id="meBinderMeta">当前卡包</small></span>
+          </button>
+          <button type="button" class="me-action" data-me-action="odds">
+            <i aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 2.6 12 7.6l5.3.4-4.1 3.4 1.3 5.2L10 13.8l-4.5 2.8 1.3-5.2L2.7 8l5.3-.4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></i>
+            <span><strong>出卡概率</strong><small>每包 5 张，各品质几率</small></span>
+          </button>
+          <button type="button" class="me-action" data-me-action="admin" id="meAdminAction" hidden>
+            <i aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 2.5 16 5v4.6c0 3.7-2.5 6.6-6 7.9-3.5-1.3-6-4.2-6-7.9V5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m7.3 10 1.9 1.9 3.6-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>
+            <span><strong>管理后台</strong><small>卡片、用户、分类与概率</small></span>
+          </button>
+        </section>
+
+        <nav class="me-menu" aria-label="账号设置">
+          <button type="button" data-me-action="tasks"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><rect x="3.5" y="3" width="13" height="14" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m6.5 9.5 2.2 2.2 4.8-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>任务</span><b aria-hidden="true">›</b></button>
+          <button type="button" data-me-collection aria-haspopup="dialog" aria-controls="binderModal"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><rect x="3" y="2.5" width="14" height="15" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 2.5v15M10.2 7.2h3.8M10.2 10.4h2.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></i><span>我的集卡</span><b aria-hidden="true">›</b></button>
+          <button type="button" data-me-go="info"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><circle cx="10" cy="7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 16.6c.9-3 3.3-4.4 6.2-4.4s5.3 1.4 6.2 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></i><span>昵称与简介</span><b aria-hidden="true">›</b></button>
+          <button type="button" data-me-go="avatar"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><rect x="3" y="3" width="14" height="14" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7.6" cy="8" r="1.5" fill="currentColor"/><path d="m4 15 4.2-4 3 2.6 2.2-1.8L17 14.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span>更换头像</span><b aria-hidden="true">›</b></button>
+          <button type="button" data-me-go="password"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><rect x="4" y="9" width="12" height="8" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 9V6.6a3.2 3.2 0 0 1 6.4 0V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i><span>修改密码</span><b aria-hidden="true">›</b></button>
+          <button type="button" id="logoutBtn" class="me-danger"><i class="me-menu-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15"><path d="M8 4H5.5A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8M12 6.5 15.5 10 12 13.5M15.5 10H8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>退出登录</span></button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="me-view me-sub" data-me-view="info" hidden>
+      <header class="me-bar"><button type="button" class="me-icon-btn" data-me-back aria-label="返回"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="me-bar-title">昵称与简介</span><i></i></header>
+      <form id="profileForm" class="me-form">
+        <label>昵称<input name="nickname" required maxlength="16" placeholder="1–16 个字"></label>
+        <label>简介<textarea name="bio" maxlength="80" placeholder="一句话介绍自己，可以留空"></textarea><small class="me-count" id="bioCount">0 / 80</small></label>
+        <p id="profileError" role="alert"></p>
+        <button type="submit">保存</button>
+      </form>
+    </section>
+
+    <section class="me-view me-sub" data-me-view="avatar" hidden>
+      <header class="me-bar"><button type="button" class="me-icon-btn" data-me-back aria-label="返回"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="me-bar-title">更换头像</span><i></i></header>
+      <form id="avatarForm" class="me-form">
+        <label class="me-drop">
+          <img id="avatarPreview" alt="" width="132" height="132">
+          <span>点击选择图片</span>
+          <small>方形图片效果最好 · PNG / JPEG / WEBP / GIF · 小于 2MB</small>
+          <input name="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+        </label>
+        <p id="avatarError" role="alert"></p>
+        <button type="submit">使用这张头像</button>
+      </form>
+    </section>
+
+    <section class="me-view me-sub" data-me-view="password" hidden>
+      <header class="me-bar"><button type="button" class="me-icon-btn" data-me-back aria-label="返回"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="me-bar-title">修改密码</span><i></i></header>
+      <form id="passwordForm" class="me-form">
+        <label>原密码<input name="currentPassword" type="password" autocomplete="current-password" required></label>
+        <label>新密码<input name="newPassword" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="至少 8 个字符"></label>
+        <label>确认新密码<input name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="再输入一次"></label>
+        <p id="passwordError" role="alert"></p>
+        <button type="submit">确认修改</button>
+      </form>
+    </section>
+  </dialog>
+  <dialog id="tasksDialog" class="auth-dialog" aria-labelledby="tasksTitle">
+    <h2 id="tasksTitle">任务</h2>
+    <p id="taskBalance" role="status"></p>
+    <div id="followMissionList" aria-live="polite"></div>
+    <section class="task-card">
+      <div class="task-card-head"><h3>发布一张卡片</h3><span class="task-reward">+5 次开包</span></div>
+      <p>卡片审核通过并正式发布后，自动赠送 5 次额外开包机会。每张卡奖励一次，发布张数不限；审核未通过不发奖。</p>
+      <p id="publishRewardCount" class="task-help"></p>
+      <button type="button" class="me-chip-btn" id="taskPublishCard">去发布卡片</button>
+    </section>
+    <section class="task-card">
+      <div class="task-card-head"><h3>邀请好友</h3><span class="task-reward">+20 次开包 / 人</span></div>
+      <p>好友通过你的链接成功注册，你可获得 20 次额外开包机会。每日可免费开 10 包，北京时间零点刷新，额外次数可累计。</p>
+      <input id="inviteURL" aria-label="邀请链接" readonly>
+    </section>
+    <form method="dialog" class="task-actions">
+      <button class="me-chip-btn">关闭</button>
+      <button type="button" class="me-chip-btn" id="copyInvite" disabled>复制邀请链接</button>
+    </form>
+  </dialog>
+  <dialog id="tierGuide" class="auth-dialog" aria-labelledby="guideTitle"><h2 id="guideTitle">卡面简介</h2><p id="guideBook"></p><table><thead><tr><th>等级</th><th>基础权重占比</th></tr></thead><tbody id="tierOdds"></tbody></table><p id="tierProgress" class="tier-progress" role="status" hidden></p><p id="tierPity"></p><p>累计开包会逐步增加高品质卡权重，降低同品质中已收藏卡的权重。实际出卡概率随卡池、开包进度和收藏变化。</p><form method="dialog"><button>关闭</button></form></dialog>
+  <dialog id="composerDialog" class="composer" aria-labelledby="composerTitle">
+    <form id="createCardForm" class="composer-shell" novalidate>
+      <header class="me-bar">
+        <button type="button" class="me-icon-btn" id="composerClose" aria-label="关闭"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <span class="me-bar-title" id="composerTitle">创建卡片</span>
+        <i></i>
+      </header>
+      <div class="composer-layout">
+        <section class="composer-stage" aria-label="卡片预览">
+          <article class="card composer-reference revealed front-visible" id="composerCard"></article>
+        </section>
+        <div class="composer-scroll">
+          <section class="composer-block">
+            <h3>选择分类</h3>
+            <div class="composer-cats" id="cardCategories" role="radiogroup" aria-label="分类"></div>
+            <p class="composer-tip" id="cardHint"></p>
+            <div class="composer-apply" id="applyFields" hidden>
+              <div class="composer-alert">
+                <strong>申请分类需要审核</strong>
+                <p>申请分类需要确保分类有意义才能通过审核。如果分类不被通过，这张卡片也会同时被拒绝，请谨慎发布。</p>
+              </div>
+              <label>新分类名<input name="newCategory" maxlength="8" placeholder="2–8 个字，例如：美食"></label>
+              <label>申请理由<textarea name="reason" maxlength="80" placeholder="这个分类会收集什么样的卡？为什么现有分类放不下？"></textarea><small class="me-count" id="reasonCount">0 / 80</small></label>
+            </div>
+          </section>
+
+          <section class="composer-block">
+            <h3>卡片内容</h3>
+            <fieldset id="cityField" class="region-field" hidden>
+              <legend>选择地区</legend>
+              <input type="hidden" name="cityCode">
+              <div class="region-grid">
+                <label>省 / 自治区 / 直辖市<select data-region-level="1" aria-label="省份" disabled></select></label>
+                <label>市 / 地区<select data-region-level="2" aria-label="城市" disabled></select></label>
+                <label>区 / 县<select data-region-level="3" aria-label="区县" disabled></select></label>
+                <label>乡 / 镇 / 街道<select data-region-level="4" aria-label="乡镇街道" disabled></select></label>
+                <label>村 / 社区<select data-region-level="5" aria-label="村庄社区" disabled></select></label>
+              </div>
+              <p data-region-status class="region-help" role="status">可逐级选择到村或社区，也可以只选择到你想公开的层级。</p>
+              <button data-region-retry type="button" class="me-chip-btn" hidden>重试加载地区</button>
+            </fieldset>
+            <label>卡名<input name="title" maxlength="10" placeholder="最多 10 个字"><small class="me-count" id="titleCount">0 / 10</small></label>
+            <label>内容<textarea name="body" placeholder="写下你想留给别人的内容"></textarea></label>
+            <div class="composer-drop-row">
+              <label class="composer-drop">
+                <input name="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+                <i aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><rect x="3" y="3" width="14" height="14" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7.6" cy="8" r="1.5" fill="currentColor"/><path d="m4 15 4.2-4 3 2.6 2.2-1.8L17 14.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></i>
+                <span><strong id="dropLabel">添加配图</strong><small>可选 · PNG / JPEG / WEBP / GIF · 小于 2MB</small></span>
+              </label>
+              <button type="button" class="me-chip-btn" id="cardImageClear" hidden>移除</button>
+            </div>
+          </section>
+
+          <section class="composer-block" id="shareField" hidden>
+            <h3>公开个人信息</h3>
+            <div class="composer-seg">
+              <label><input type="radio" name="shareProfile" value="0" checked><span>不公开</span></label>
+              <label><input type="radio" name="shareProfile" value="1"><span>公开昵称、头像和简介</span></label>
+            </div>
+            <label id="socialAccountField" hidden>社交媒体账号（选填）<input name="socialAccount" maxlength="80" placeholder="例如：小红书 @周末散步"><small>会随这张卡的公开资料一起展示。</small></label>
+            <div id="shareWarning" class="composer-alert is-warn" hidden>
+              <strong>请注意防范诈骗</strong>
+              <p>如果有人通过本平台联系你，请先核实对方身份。不要转账、借钱，不要提供验证码、银行卡或密码，也不要点击来路不明的链接。平台不会以审核、中奖或客服的名义向你收取任何费用。遇到索要钱财或催促立刻操作，请直接拒绝，以免遭受财产损失。</p>
+            </div>
+          </section>
+
+          <section class="composer-block composer-pact">
+
+            <label class="composer-agree"><input name="agreed" type="checkbox"><span>我已阅读并同意《卡片发布协议》</span></label>
+          </section>
+        </div>
+      </div>
+      <footer class="composer-foot">
+        <p id="cardError" role="alert"></p>
+        <button type="submit" id="composerSubmit" disabled>同意协议并提交审核</button>
+      </footer>
+    </form>
+  </dialog>
+  <dialog id="publishAgreement" aria-labelledby="agreementTitle">
+    <h2 id="agreementTitle">卡片发布协议</h2>
+    <ol>
+              <li>卡片要有真实、具体的内容。不要发布灌水、复制粘贴、无意义的文字或图片。</li>
+              <li>不得发布辱骂、骚扰、歧视、色情、暴力、违法犯罪内容，也不得侵犯他人的隐私、肖像、名誉或著作权。</li>
+              <li>不得借卡片索要钱财、引流到站外交易、散布虚假信息或实施诈骗。</li>
+              <li>同一账号多次发布无意义或违规内容，审核会被拒绝，账号也可能被封禁。</li>
+              <li>申请新分类时，分类需要有明确的意义；分类未通过时，随分类提交的卡片会一并被拒绝。</li>
+              <li>社交卡若选择公开个人信息，其他用户可能据此联系你。请自行判断，不要向陌生人透露财产信息。</li>
+              <li>你提交的文字和图片会先进入审核。通过之后才会出现在卡包里，并可能被其他用户抽到和查看。</li>
+            </ol>
+    <form method="dialog"><button value="cancel" class="me-chip-btn">暂不同意</button><button value="accept" class="me-chip-btn">已阅读并同意</button></form>
+  </dialog>
+  <dialog id="creationResult" aria-labelledby="creationResultTitle">
+    <h2 id="creationResultTitle">你的卡片等级</h2>
+    <div id="creationResultCard" class="card composer-reference revealed front-visible"></div>
+    <p id="creationResultText" role="status"></p>
+    <form method="dialog"><button class="me-chip-btn">完成</button></form>
+  </dialog>
+  <dialog id="wordDetail" class="word-detail" aria-labelledby="detailTitle"><section class="word-detail-panel"><button id="closeWordDetail" type="button" aria-label="关闭卡片详情"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><div class="dt-stage"><i class="dt-glow" aria-hidden="true"></i><div id="detailCard"></div><p class="dt-stage-hint">移动或拖动，看卡面的光</p></div><div id="detailInfo"></div></section></dialog>
+  <p id="wordToast" class="word-toast" role="status" hidden></p>
+  <p class="sr-only" id="liveStatus" aria-live="polite"></p>
+
+  <script type="module" src="src/boot.js?v=2"></script>
+</body>
+</html>
